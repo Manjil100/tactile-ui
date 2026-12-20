@@ -2,7 +2,7 @@
 
 **Ten micro-interactions that make an interface feel expensive.** Every one is live in the browser: tap it, hold it, drag it. Then open the code to see the trick.
 
-**Live demo:** [tactile-ui.vercel.app](https://tactile-ui.vercel.app)
+**Live demo:** [tactile-manjil.vercel.app](https://tactile-manjil.vercel.app)
 
 ![Tactile preview](docs/preview.jpg)
 
