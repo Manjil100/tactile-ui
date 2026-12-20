@@ -47,7 +47,7 @@ python3 -m http.server 8000
 
 ## Author
 
-**Manjil Khatiwoda** · [github.com/Manjil100](https://github.com/Manjil100)
+**Manjil Khatiwada** · [github.com/Manjil100](https://github.com/Manjil100)
 
 ## Licence
 
